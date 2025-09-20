@@ -1,0 +1,13 @@
+SubjectCode,SubjectName,Credits,Instructor,PrerequisiteCode,MaxCapacity,CurrentEnrollment
+05501001,Introduction to Programming,3,Dr. Robert Chen,,30,15
+05501002,Data Structures,3,Prof. Lisa Kumar,05501001,25,10
+05501003,Web Development Basics,3,Dr. Mark Thompson,,-1,20
+05502001,Mathematics for Computing,3,Prof. Anna Lee,,40,18
+05502002,Discrete Mathematics,3,Dr. David Park,05502001,35,12
+90691001,English Communication,2,Ms. Jennifer Brown,,-1,25
+90691002,Critical Thinking,2,Dr. Michael Green,,30,22
+90692001,Thai Culture and Society,2,Prof. Somchai Jaidee,,-1,30
+05503001,Database Fundamentals,3,Dr. Susan Miller,05501001,28,15
+05503002,Object-Oriented Programming,3,Prof. James Wilson,05501002,25,8
+05504001,Algorithms,3,Dr. Emily Davis,05501002,20,5
+90693001,Physics for Engineers,3,Prof. Richard Taylor,,35,20
